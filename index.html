@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>三角洲戰術模擬系統</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>三角洲戰術模擬系統</h1>
+
+    <div class="bar">
+        <button class="btn" data-mode="m1">烽火地帶</button>
+        <button class="btn" data-mode="m2">黑潮爆破</button>
+        <button class="btn" data-mode="m3">全面戰場</button>
+    </div>
+
+    <div id="fbar" class="fbar">
+        <button class="fbtn" data-func="f1">武器查詢功能</button>
+        <button class="fbtn" data-func="f2">木樁模擬排名</button>
+    </div>
+
+    <div id="sbar" class="sbar">
+        <span class="tlabel">種類：</span>
+        <select id="tpselect" class="select"></select>
+        <span class="tlabel">武器：</span>
+        <select id="wpselect" class="select"></select>
+        <span class="tlabel">子彈：</span>
+        <select id="blselect" class="select"></select>
+    </div>
+
+    <div id="result"></div>
+
+    <div id="tbar" class="tbar">
+        <div class="trow">
+            <span class="tlabel">血量：</span>
+            <input type="number" id="hpinput" class="input" placeholder="100">
+        </div>
+        <div class="trow">
+            <span class="tlabel">頭盔：</span>
+            <select id="hmselect" class="select"></select>
+            <input type="number" id="hminput" class="input" placeholder="0">
+        </div>
+        <div class="trow">
+            <span class="tlabel">護甲：</span>
+            <select id="amselect" class="select"></select>
+            <input type="number" id="aminput" class="input" placeholder="0">
+        </div>
+        <div class="trow">
+            <span class="tlabel">命中率：</span>
+            <input type="number" id="hrinput" class="input" placeholder="1">
+        </div>
+        <div class="trow">
+            <button id="confirm" class="tbtn">開始計算</button>
+        </div>
+    </div>
+
+    <div class="trow">
+        <div id="pntfilter" class="trow">
+            <span class="tlabel">子彈穿透 (pnt) 範圍：</span>
+            <select id="pntmin" class="select">
+                <option value="0" selected>最低 0</option>
+                <option value="1">最低 1</option>
+                <option value="2">最低 2</option>
+                <option value="3">最低 3</option>
+                <option value="4">最低 4</option>
+                <option value="5">最低 5</option>
+            </select>
+            <span class="tlabel">~</span>
+            <select id="pntmax" class="select">
+                <option value="0">最高 0</option>
+                <option value="1">最高 1</option>
+                <option value="2">最高 2</option>
+                <option value="3">最高 3</option>
+                <option value="4">最高 4</option>
+                <option value="5" selected>最高 5</option>
+            </select>
+        </div>
+    </div>
+
+    <div id="fresult"></div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
